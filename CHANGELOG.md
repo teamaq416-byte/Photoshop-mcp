@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.7.5 — Protected code
+- **The installed code is now packed**: it works exactly as before, but can no longer be read, copied or changed easily. Nothing changes in how you use PS Buddy.
+- The files of how releases are built are no longer installed.
+- **Upscale: Place in Photoshop** now offers **New tab** or **This document**. In the same document the result is a new Smart Object layer over the original, with every upscaled pixel kept inside - scale it up and it stays sharp.
+
 ## v1.7.4 — Stays in its tab, better Upscale
 - **Work stays in its own document.** Switch to another Photoshop tab and PS Buddy pauses, then continues when you come back. **Keep working** lets it work behind your tab.
 - **Upscale: no more black pictures** on GTX 16-series cards. Every graphics card is now checked.

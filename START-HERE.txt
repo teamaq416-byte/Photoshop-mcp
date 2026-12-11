@@ -1,6 +1,6 @@
-PHOTOSHOP MCP v1.7.4 + PS BUDDY PANEL
+PHOTOSHOP MCP v1.7.5 + PS BUDDY PANEL
 ====================================================================
-NEW in 1.7.4: PS Buddy's work stays in its own Photoshop tab (it pauses when you switch tabs, or keeps working behind
+NEW in 1.7.5: PS Buddy's work stays in its own Photoshop tab (it pauses when you switch tabs, or keeps working behind
   your tab); Upscale gives a right picture on every graphics card; Big view opens inside Photoshop.
 NEW in 1.7.3: Upscale - free AI on your own PC makes pictures 2x, 4x or 8x bigger (sharp edges, transparency kept).
   Optional: PS Buddy > Tools > Upscale > Install. Its models update themselves (about once a day).
