@@ -1,0 +1,87 @@
+PHOTOSHOP MCP v1.7.4 + PS BUDDY PANEL
+====================================================================
+NEW in 1.7.4: PS Buddy's work stays in its own Photoshop tab (it pauses when you switch tabs, or keeps working behind
+  your tab); Upscale gives a right picture on every graphics card; Big view opens inside Photoshop.
+NEW in 1.7.3: Upscale - free AI on your own PC makes pictures 2x, 4x or 8x bigger (sharp edges, transparency kept).
+  Optional: PS Buddy > Tools > Upscale > Install. Its models update themselves (about once a day).
+NEW in 1.7.2: AI Cutout no longer crashes Photoshop or slows down when the graphics card is busy.
+NEW in 1.7.1: Cut out objects is now in the Tools tab: much faster, better edges (BiRefNet), "Analyze the picture
+first" (see what can be cut, tick what you want), a progress bar with the time; AI models update by themselves. Fixes: the Cut out
+button and "cut out ..." in the chat now really start; no old code after an automatic update.
+NEW in 1.7.0: AI Cutout - free AI on your own PC cuts objects out of any picture into layers with masks (fur and
+  hair too). Optional: PS Buddy > Settings > AI Cutout > Install.
+1.6.9: Sign in with browser (no terminal - like Claude Desktop), a 3-step first-run guide, 'Fix it' when
+  Photoshop stops answering, a big 'Undo these changes', Stop on the working card and a Before / After slider.
+1.6.8: Windows installer Photoshop-MCP-Setup.exe (a normal app installer - Python inside, Start menu, Settings > Apps),
+  PS Buddy in its OWN WINDOW (the "PS Buddy" icon, or Open-PS-Buddy.bat / .command) next to the panel in Photoshop,
+  and updates like a normal app: "A new version is ready" with What's new / Update now / Remind me later / Skip.
+Cursor works inside PS Buddy too, and Settings > Accounts lets you add more Claude / Codex sign-ins:
+  when one hits its limit, press "Continue with <account>" and the same chat goes on there.
+
+PS Buddy - a chat panel INSIDE Photoshop (Claude / Codex / Antigravity / Cursor, Ask / Do, live steps, Allow / Deny).
+  Installed automatically with the MCP. After installing, restart Photoshop and open:
+    Every Photoshop (2019 and newer): Window > Extensions (legacy) > PS Buddy
+  Needs Claude Code CLI, Codex CLI, Antigravity CLI (agy) or Cursor CLI (cursor-agent) signed in. Panel says "helper offline"? run Start-PS-Buddy.
+  Remove everything: Uninstall-Windows.bat / Uninstall-Mac.command (asks before deleting your data).
+  Updates: PS Buddy tells you when a new version is ready (Settings > Updates).
+  Chats are saved: History tab. Every Do reply has a Revert button.
+  Tap + next to the chat box for Analyze (design ideas + Fix it), Export layers (PNG + JSON) and more.
+  PS Buddy remembers how you work (Settings > Memory - notes, not model training).
+  Skills you install for Claude Code / Codex work in the panel too (Settings > Skills).
+
+ONE CLICK: it checks this computer and installs only what is missing - Python, Git (+ Git Bash for Claude Code),
+  Node.js, Claude Desktop, Claude Code CLI, Codex CLI, and the Cursor CLI when Cursor is installed - then shows a summary.
+  Windows: double-click Photoshop-MCP-Setup.exe (or the script version, Photoshop-MCP-Setup.cmd).
+  Mac: double-click Photoshop-MCP-Setup-Mac.zip, then right-click Photoshop-MCP-Setup-Mac.command > Open
+       (installs into ~/Applications/Photoshop-MCP; Homebrew may ask your Mac password once).
+  PS Buddy updates Claude Code, Codex and the Cursor CLI once a week by itself (Settings > Updates).
+
+EASIEST (Windows): double-click Photoshop-MCP-Setup.cmd - ONE file installs everything (Python, MCP for Claude
+  Desktop / Claude Code / Codex / Antigravity / Cursor, skills, PS Buddy panel, Codex CLI + sign-in, Claude Code CLI + sign-in, Collaboration
+  Mode) into %LOCALAPPDATA%\Photoshop-MCP (C:\Users\<you>\AppData\Local\Photoshop-MCP). Afterwards everything is in
+  Start menu > Photoshop MCP (and the "Photoshop MCP" shortcut on the desktop). It asks only one thing: which AI leads (Claude or Codex, Enter = Claude).
+  New PS Buddy tool: + > Check spelling (all text layers), then "Fix all spelling".
+
+Manual way:
+1) Extract this ZIP into a PERMANENT folder (the MCP runs from here).
+2) Windows: run Install-Windows.bat.  macOS: run Install-Mac.command.
+   (No Codex CLI? The installer asks to install + sign in. Or later tell Claude: "install Codex CLI".)
+   Claude Desktop from claude.ai AND from the Microsoft Store are both detected automatically.
+   (Claude Code CLI is optional; the installer asks. Claude Desktop does not need it.)
+   Antigravity and Cursor are set up automatically when they are on this computer (nothing to choose).
+3) If you have BOTH Claude and Codex: run Set-Collaboration-Mode once and pick the Main agent.
+4) Fully close and reopen Claude Desktop / Claude Code / Codex / Antigravity / Cursor.
+   Cursor: Settings > MCPs should list photoshop, photoshop-design, photoshop-motion with green dots.
+5) Open Photoshop, then ask your agent:
+   "Use Photoshop MCP. Run photoshop_doctor, photoshop_compatibility_report, phase9_selftest,
+    phase10_selftest and collaboration_status. Report PASS, FAIL and UNVERIFIED. Don't modify my PSD."
+   If anything ever fails or hangs, ask: "run photoshop_doctor".
+6) Optional: Test-Collaboration (offline checks + optional real Codex/Claude ping).
+
+INCLUDED SKILLS (installed automatically for Codex + Claude Code; Cursor / Antigravity read them with photoshop_playbook)
+  careful-photoshop-work      How to work carefully: right tool, zoom in and check (view_details), fix, report honestly
+  game-art-direction-ux       Game UI/UX + art direction expert (reviews, briefs, store / popup / HUD rules)
+  photoshop-photo-expert      Photoshop how-to + photo editing / retouching expert
+  game-ui-editable-psd        Native/Generated/Hybrid UI recreation (+ v5 collab section)
+  game-ui-to-editable-psd     Game UI -> Editable PSD v4 construction standard (+ v5 collab section)
+  native-digital-painting     Mouse-free Photoshop painting (never AI generation)
+  reusable-smart-objects      Shared editable repeated artwork
+  component-asset-workflow    Phase 3 components and asset placement
+  layout-artboard-workflow    Phase 4 guides, grids, artboards
+  visual-reference-matching   Phase 5 compare / correct / re-check
+  export-production-workflow  Phase 6 exports, versions, checkpoints
+  timeline-animation-workflow Phase 7 frame animation, GIF / PNG sequence
+  full-photoshop-agent        Phase 8 end-to-end orchestration
+  photoshop-collaboration     Phase 9 Main-agent collab workflow
+  photoshop-collab-imagegen   Phase 9 Codex as image generator
+
+COLLAB IMAGE FLOW
+  plan batch -> YOU approve in chat -> Codex generates in background -> PNG validated
+  (real alpha, trimmed, fitted) -> placed as named Smart Object in the right group.
+  Nothing is generated without your explicit yes.
+  Codex limit hit? You get options: ElevenLabs (credits, asks first) or ChatGPT chat by hand.
+
+TOO MANY TOOLS? Create toolsets.json here:  {"disabled": ["mouse","animation"]}
+Then restart the client. See README.md -> Toolsets.
+
+Do not delete server.py, the helper .py files, install.py, requirements.txt, skills/ or tools/.

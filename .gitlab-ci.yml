@@ -1,0 +1,29 @@
+# The public page of Photoshop MCP + PS Buddy: installer, documentation and releases. The source code is private.
+# A tag v<version> carries the ready release files in release/; this job publishes them as a GitLab Release.
+stages: [release]
+
+release:
+  stage: release
+  image: registry.gitlab.com/gitlab-org/cli:latest
+  rules:
+    - if: $CI_COMMIT_TAG =~ /^v/
+  script:
+    - echo "Release $CI_COMMIT_TAG"
+    - test -s release/Photoshop-MCP.zip && test -s release/update.json && test -s release/Photoshop-MCP-Setup.exe
+  release:
+    tag_name: $CI_COMMIT_TAG
+    name: "Photoshop MCP $CI_COMMIT_TAG"
+    description: "./release/release-notes.md"
+    assets:
+      links:
+        - name: Photoshop-MCP-Setup.exe
+          url: "$CI_PROJECT_URL/-/raw/$CI_COMMIT_TAG/release/Photoshop-MCP-Setup.exe?inline=false"
+          link_type: package
+        - name: Photoshop-MCP-Setup.cmd
+          url: "$CI_PROJECT_URL/-/raw/$CI_COMMIT_TAG/release/Photoshop-MCP-Setup.cmd?inline=false"
+        - name: Photoshop-MCP-Setup-Mac.zip
+          url: "$CI_PROJECT_URL/-/raw/$CI_COMMIT_TAG/release/Photoshop-MCP-Setup-Mac.zip?inline=false"
+        - name: Photoshop-MCP.zip
+          url: "$CI_PROJECT_URL/-/raw/$CI_COMMIT_TAG/release/Photoshop-MCP.zip?inline=false"
+        - name: update.json
+          url: "$CI_PROJECT_URL/-/raw/$CI_COMMIT_TAG/release/update.json?inline=false"

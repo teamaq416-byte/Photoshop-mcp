@@ -1,0 +1,41 @@
+Photoshop MCP + PS Buddy - License
+
+Copyright (c) 2026 Hamza Shafiq. All rights reserved.
+
+This software ("the Software") is the property of Hamza Shafiq. It is licensed, not sold.
+
+1. What you may do
+   - Download, install and use the Software free of charge, on any number of your own computers.
+   - Use it for personal and for commercial work. Everything you make with it is yours.
+
+2. What you may not do without written permission from the copyright holder
+   - Copy, re-upload, share or distribute the Software or any part of it. Share the link to the official download
+     page instead.
+   - Sell, rent, sublicense or bundle the Software, or offer it as part of a paid product or service.
+   - Change the Software, or make and publish your own version or a product based on it.
+   - Rename or rebrand the Software, or remove or change its name, credits or this license.
+   - Decompile, reverse engineer or take code, designs or other parts out of the Software, except where the law
+     gives you that right and it cannot be taken away by a license.
+
+3. Other people's parts
+   The Software works with, and can download, programs and AI models made by other people (for example Python
+   libraries and the AI Cutout and Upscale models). Each of those keeps its own license; some models are for
+   non-commercial use only and are marked that way in the app. This license does not change those licenses.
+
+4. Earlier versions
+   Versions 1.7.3 and earlier were published under the MIT License. Copies of those versions stay under the MIT
+   License. This license applies to version 1.7.4 and to every later version.
+
+5. End of the license
+   Your permission to use the Software ends by itself if you break these terms. You must then stop using it and
+   delete your copies.
+
+6. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+   THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE. Always keep a copy of important files before using the Software on them.
+
+For permission requests, open an issue on the official project page:
+https://github.com/teamaq416-byte/Photoshop-mcp
