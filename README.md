@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/img/banner.png" alt="Photoshop MCP + PS Buddy: the PS Buddy chat panel after building a Daily Reward popup with 22 editable layers" width="860"></p>
+<p align="center"><img src="docs/img/banner.png" alt="Photoshop MCP + PS Buddy: the PS Buddy chat panel after building a summer sale post with editable layers" width="860"></p>
 
 <p align="center">
 <a href="https://gitlab.com/teamaq416/photoshop-mcp/-/releases/permalink/latest"><img src="https://img.shields.io/gitlab/v/release/teamaq416%2Fphotoshop-mcp?color=31a8ff&label=release" alt="Latest release"></a>
@@ -14,17 +14,32 @@
 One tool for all Photoshop work - posters, social posts, photo edits, app and game UI: build editable layouts, cut out
 objects, upscale pictures, rebuild a screenshot as a PSD, make frame animations, export layers, and let two AI agents share the work.
 
-**Built over time.** Photoshop MCP grew through private versions 4.x – 5.6.1 ([history](docs/HISTORY.md)),
-then 1.0.0 shipped on 19 October 2026. Every release since then is in [Releases](https://gitlab.com/teamaq416/photoshop-mcp/-/releases) and the
-[CHANGELOG](CHANGELOG.md).
+## Timeline
+
+Built step by step since before October 2026: **24 public releases and 90+ updates**. Every change is in the [CHANGELOG](CHANGELOG.md).
+
+| When | What came |
+|---|---|
+| Before Oct 2026 | Private versions 4.x – 5.6.1: the PS Buddy panel, chat history, memory, layer export, automatic updates ([history](docs/HISTORY.md)) |
+| 19 Oct 2026 | **1.0.0** - first public release |
+| 22 Oct | Change camera |
+| 30 Oct | VFX and frame animations in the Timeline |
+| 6 Nov | Google Antigravity joins Claude and Codex |
+| Mid Nov | Cursor in PS Buddy, several accounts per AI |
+| 24 Nov | One-click setup that checks the computer, Mac one-click |
+| 27 Nov | A real installer, PS Buddy in its own window, updates like a normal app |
+| 30 Nov | Sign in with your browser, a friendlier PS Buddy |
+| 1 Dec | AI Cutout: free object cut-outs on your own PC |
+| 10 Dec | Upscale: bigger, sharper pictures with free AI |
+| 11 Dec | Stays in its own document tab; protected code and a new license |
 
 ## See it in action
 
-<p align="center"><img src="docs/img/ps-buddy-demo.gif" alt="PS Buddy in action: a request is typed, each Photoshop step runs live, and the reply lists the 22 editable layers it built" width="760"></p>
+<p align="center"><img src="docs/img/ps-buddy-demo.gif" alt="PS Buddy in action: a request is typed, each Photoshop step runs live, and the reply lists the editable layers it built" width="760"></p>
 
 ## How it works
 
-<p align="center"><img src="docs/img/how-it-works.png" alt="The PS Buddy panel in Do mode after building a Daily Reward popup with shape layers, live text and Smart Objects" width="760"></p>
+<p align="center"><img src="docs/img/how-it-works.png" alt="The PS Buddy panel in Do mode after building a summer sale post with shape layers, live text and Smart Objects" width="760"></p>
 
 1. **Type** what you want in the PS Buddy chat panel inside Photoshop. **Ask** only looks, **Do** makes changes.
 2. **The AI builds it** with Photoshop's own shape layers, live text and Smart Objects.
@@ -135,6 +150,8 @@ On a Mac without Homebrew it installs Homebrew first, which asks for your Mac pa
    or **Plugins › PS Buddy** on Photoshop 2022 v23.3 and newer.
 
 3. First check, from any AI client: *"Run photoshop_doctor and tell me PASS / FAIL."*
+
+<p align="center"><img src="docs/img/quick-start.gif" alt="Quick start in 5 steps: open PS Buddy, pick your AI, say what you want, watch it build, then compare and keep or undo" width="760"></p>
 
 ### Uninstall
 Installed with the Setup.exe: **Settings › Apps › Photoshop MCP + PS Buddy › Uninstall** (it asks whether to keep your chats).
