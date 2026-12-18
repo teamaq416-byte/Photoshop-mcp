@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.7.6 — First Use and a clearer update window
+- **New First Use**: 5 short steps when PS Buddy opens for the first time: pick your AI, what is sent and to whom, a check of your PC with fixes, the optional AI tools, and a safe practice document. Settings › How PS Buddy works opens it again.
+- **Ask before big changes** (Settings › Do mode): deleting layers, resizing the document and other big changes wait for your **Approve**; the AI also shows its plan first. Small changes go ahead.
+- **Repair a half-installed Codex**: when a Codex update stopped half-way, Check your PC and Settings › Accounts show **Repair**.
+- First Use shows the download progress of the AI tools, checks your PC again by itself, and closes the practice document for you.
+- **Press Esc twice** to stop everything that is running.
+- **Fixed**: cmd windows flashing on every click when Codex's own launcher was missing after an interrupted update.
+- **The update window shows both versions**: *Current version* and *Latest version*, the new one in green.
+- **Do not show again**: no more update pop-ups. You can still update any time from **Settings › Updates**, where a switch turns the pop-up back on.
+
 ## v1.7.5 — Protected code
 - **The installed code is now packed**: it works exactly as before, but can no longer be read, copied or changed easily. Nothing changes in how you use PS Buddy.
 - The files of how releases are built are no longer installed.

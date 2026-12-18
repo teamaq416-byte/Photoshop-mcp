@@ -149,7 +149,12 @@ On a Mac without Homebrew it installs Homebrew first, which asks for your Mac pa
    or open the panel: **Window › Extensions (legacy) › PS Buddy** (Photoshop 2019 to 2022: **Window › Extensions › PS Buddy**),
    or **Plugins › PS Buddy** on Photoshop 2022 v23.3 and newer.
 
-3. First check, from any AI client: *"Run photoshop_doctor and tell me PASS / FAIL."*
+3. The first time PS Buddy opens, **First Use** walks you through five short steps: pick your AI, see what is sent,
+   a check of your PC, the free AI tools, and a safe practice document. **Settings › How PS Buddy works** opens it again.
+
+<p align="center"><img src="docs/img/first-use.png" alt="First Use: Pick your AI and Try it safely, two of the five short steps when PS Buddy opens for the first time" width="760"></p>
+
+4. First check, from any AI client: *"Run photoshop_doctor and tell me PASS / FAIL."*
 
 <p align="center"><img src="docs/img/quick-start.gif" alt="Quick start in 5 steps: open PS Buddy, pick your AI, say what you want, watch it build, then compare and keep or undo" width="760"></p>
 
@@ -178,6 +183,9 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 | **Ask / Do** | **Ask** (blue) only looks and explains, it never changes your PSD. **Do** (amber) makes the changes; risky steps (scripts, closing files, mouse control) ask *Allow / Deny* first. |
 | **Sign in with browser** | No terminal: if Claude, Codex or Cursor is not signed in, one click opens the sign-in page in your browser and PS Buddy notices by itself when you are done. A message typed while signed out waits and is sent right after. The first start is 3 steps: pick your AI, sign in, try it. |
 | **Undo these changes** | Every Do reply takes a History snapshot first, so one click puts the document back. **Stop** sits on the working card while a reply runs. |
+| **First Use** | Five short steps the first time PS Buddy opens: pick your AI, what is sent and to whom, a check of your PC with fixes, the free AI tools, and a practice document so your own files are not touched. Settings › How PS Buddy works opens it again. |
+| **Ask before big changes** | Settings › Do mode: deleting layers, resizing the document and other big changes wait for your **Approve**, and the AI shows its plan first. Small changes go ahead. |
+| **Esc twice** | Press Esc twice to stop everything that is running: the AI reply and an Upscale run. |
 | **Before / After** | After a Do reply, drag the slider to compare your document before and after (Settings › Do mode to turn it off). |
 | **Friendly errors** | Plain words and one button: **Sign in with browser**, **Fix it** (reconnects to Photoshop when it stops answering; Ask retries once by itself) or **Try again**. The technical text is under **Details**. |
 | **Reference images** | Paste, drop or add an image, then *Match this style*, *Recreate as layers*, *Place as Smart Object* or *Compare*. |
@@ -360,12 +368,13 @@ is checked against its sha256 and tested before it is used).
 
 ## Updates
 
-<p align="center"><img src="docs/img/stays-updated.png" alt="PS Buddy: a new version is ready, with What's new, Update now, Remind me later and Skip this version; and Settings, Updates" width="760"></p>
+<p align="center"><img src="docs/img/stays-updated.png" alt="PS Buddy: a new version is ready, with What's new, Update now, Remind me later, Skip this version and Do not show again" width="760"></p>
 
 Like a normal app: installed copies look for a new release a minute after start and every 6 hours and download it
 in the background. PS Buddy then shows **A new version of PS Buddy is ready** with **What's new** (that version's
-part of the [CHANGELOG](CHANGELOG.md)) and three choices: **Update now**, **Remind me** (in 1 hour / tomorrow / next
-week) or **Skip this version**. It never interrupts a running reply. The update takes under a minute: backup first,
+part of the [CHANGELOG](CHANGELOG.md)), your current and the new version, and the choices **Update now**, **Remind me**
+(in 1 hour / tomorrow / next week), **Skip this version** or **Do not show again** (no more pop-ups; **Settings › Updates**
+still updates, and a switch there turns the pop-up back on). It never interrupts a running reply. The update takes under a minute: backup first,
 your chats and settings kept, rolled back on any error; afterwards **Updated to …** shows once what changed.
 **Settings › Updates** has **Check for updates**, **What's new**, **Download updates automatically** and
 **Install updates without asking** (off by default). On Windows there is also **Start menu › Photoshop MCP › Check for updates**.
