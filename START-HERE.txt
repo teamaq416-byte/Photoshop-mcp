@@ -1,5 +1,8 @@
-PHOTOSHOP MCP v1.7.6 + PS BUDDY PANEL
+PHOTOSHOP MCP v1.7.7 + PS BUDDY PANEL
 ====================================================================
+NEW in 1.7.7: Voice - a mic in the chat box (free, on your PC); PS Buddy suggests tidying the layers after a Do reply;
+  drag a chat onto a project to move it; Change camera
+  reads the 3D shape (2.5D preview, Quick turn without AI, 3D guide); Upscale cleans noise with AI and has 1x Clean.
 NEW in 1.7.6: a 5-step First Use, "Ask before big changes", Esc twice stops everything, no more flashing cmd windows;
   the update window shows your version and the new one; "Do not show again" stops the pop-up
   (Settings > Updates can still update).

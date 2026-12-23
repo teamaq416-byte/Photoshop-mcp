@@ -1,5 +1,38 @@
 # Changelog
 
+## v1.7.7 — Voice, drag chats into projects, 3D depth, AI noise clean
+**Voice** (new)
+- A **mic in the chat box**: click it (or hold **Ctrl+Space**), speak, and your words appear in the box - fix them, then send. **Esc** throws a recording away.
+- English, Urdu and **Roman Urdu** (Settings › Voice › Language).
+- **Send by itself after speaking** (Settings › Voice, off at first): hands-free - what you said is sent after a moment and the AI starts. Esc or typing stops it; big changes still wait for your Approve when *Ask before big changes* is on.
+- Free and on your own PC (faster-whisper small, MIT): **the sound never leaves your computer**. A one-time download of about 0.75 GB the first time you press the mic.
+
+**Tidy up the layers**
+- After a Do reply, when layers are called "Layer 12" or are empty, PS Buddy **suggests Clean up**: clear names (a text layer gets its words), empty layers and groups removed, one Undo step. Nothing changes until you press it; *Don't suggest* or Settings › Do mode turns it off.
+
+**Projects**
+- **Drag a chat onto a project** with the mouse to move it there; drag it onto *take it out of the project* to move it back out. The ••• menu still works too.
+- Tools is simpler: **Art direction** and **Save as component** are no longer tiles there. Art direction stays in each project (••• › Instructions, files & memory › Art direction) and works by itself; saved components are still in **Images › Components**.
+
+**Models**
+- Claude's newest models are in the AI menu (**Opus 5.6, Fable 5.2, Sonnet 5.6**), plus **Newest Opus / Sonnet / Haiku (auto)**, which always follow the latest one.
+- The Claude list now **syncs by itself** about once a day, so a new model shows up without a new PS Buddy version. (Codex, Cursor and Antigravity already list their own models live.)
+
+**Change camera with depth**
+- With AI Cutout installed, PS Buddy reads the layer's **3D shape (depth, Depth Anything V2 Small - free for commercial use)**.
+- The small preview now turns in **2.5D**: near parts move more than far ones.
+- **Quick turn (no AI)**: up to 25° turn and 20° height in seconds; the character never changes.
+- **3D guide**: the depth is sent to the AI with your layer, so volumes stay right in big turns.
+
+**Upscale**
+- **Clean noise now uses AI** (SCUNet, free for commercial use). It downloads once (72 MB) the first time you use it; the old filter stays as a fallback.
+- **1× Clean**: clean noise and sharpen at the same size, no upscaling.
+
+**Updates are sturdier**
+- Read-only files no longer stop an update, the panel build or a restore (this stopped the 1.7.6 update on some PCs).
+- A saved GitHub token that GitHub refuses no longer blocks checking: PS Buddy checks the public page without it.
+- No "What's new" when going back to an older version. The update log keeps every error line.
+
 ## v1.7.6 — First Use and a clearer update window
 - **New First Use**: 5 short steps when PS Buddy opens for the first time: pick your AI, what is sent and to whom, a check of your PC with fixes, the optional AI tools, and a safe practice document. Settings › How PS Buddy works opens it again.
 - **Ask before big changes** (Settings › Do mode): deleting layers, resizing the document and other big changes wait for your **Approve**; the AI also shows its plan first. Small changes go ahead.

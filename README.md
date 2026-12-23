@@ -6,10 +6,10 @@
 <img src="https://img.shields.io/badge/Photoshop-2019%2B-31a8ff" alt="Photoshop 2019+">
 <img src="https://img.shields.io/badge/Windows%20%7C%20macOS-supported-8aa4ff" alt="Windows and macOS">
 <img src="https://img.shields.io/badge/Claude%20%7C%20Codex%20%7C%20Antigravity%20%7C%20Cursor-MCP-f2b44c" alt="Claude, Codex, Antigravity, Cursor">
-<img src="https://img.shields.io/badge/MCP%20tools-273-8aa4ff" alt="273 MCP tools">
+<img src="https://img.shields.io/badge/MCP%20tools-276-8aa4ff" alt="276 MCP tools">
 </p>
 
-**Photoshop MCP** gives Claude, Codex, Antigravity, Cursor or any MCP client 273 tools to drive Adobe Photoshop.
+**Photoshop MCP** gives Claude, Codex, Antigravity, Cursor or any MCP client 276 tools to drive Adobe Photoshop.
 **PS Buddy** is the chat for it: a panel inside Photoshop, and the same chat as an app in its own window.
 One tool for all Photoshop work - posters, social posts, photo edits, app and game UI: build editable layouts, cut out
 objects, upscale pictures, rebuild a screenshot as a PSD, make frame animations, export layers, and let two AI agents share the work.
@@ -49,7 +49,13 @@ Open the panel from **Window › Extensions (legacy) › PS Buddy**, or **Plugin
 
 ## What it can make
 
-<p align="center"><img src="docs/img/what-it-does.png" alt="PS Buddy Tools tab" width="760"></p>
+<p align="center"><img src="docs/img/what-it-does.png" alt="PS Buddy Tools: Change camera, VFX, Cut out objects and Upscale" width="760"></p>
+
+<p align="center"><img src="docs/img/voice.png" alt="Voice: a mic in the chat box, listening while you speak" width="760"></p>
+
+<p align="center"><img src="docs/img/change-camera.png" alt="Change camera: the 3D globe, Quick turn without AI and the 3D guide" width="760"></p>
+
+<p align="center"><img src="docs/img/tidy-up.png" alt="After a reply PS Buddy offers to tidy up the layers: Clean up, Not now" width="760"></p>
 
 **Try saying:**
 
@@ -87,7 +93,7 @@ Use Antigravity: list the layers, then make the title bigger.
 
 ## Projects, art direction and images
 
-<p align="center"><img src="docs/img/projects.png" alt="Chats grouped in projects" width="760"></p>
+<p align="center"><img src="docs/img/projects.png" alt="Chats grouped in projects; drag a chat onto a project to move it" width="760"></p>
 
 **Projects** keep each job's chats, files and memory together.
 
@@ -101,7 +107,7 @@ All **images** and reusable **components** in one place.
 
 <p align="center"><img src="docs/img/upscale.png" alt="Upscale with a before / after slider" width="760"></p>
 
-**Upscale** pictures 2x, 4x or 8x with free AI on your own PC.
+**Upscale** pictures 2x, 4x or 8x with free AI on your own PC - or **1× Clean**: AI noise cleaning at the same size.
 
 ## Pick your AI
 
@@ -173,7 +179,7 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 ## All features
 
 <details>
-<summary><b>PS Buddy and the 273 MCP tools, in detail</b></summary>
+<summary><b>PS Buddy and the 276 MCP tools, in detail</b></summary>
 
 ### PS Buddy — chat panel inside Photoshop
 | Feature | What it does |
@@ -183,6 +189,8 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 | **Ask / Do** | **Ask** (blue) only looks and explains, it never changes your PSD. **Do** (amber) makes the changes; risky steps (scripts, closing files, mouse control) ask *Allow / Deny* first. |
 | **Sign in with browser** | No terminal: if Claude, Codex or Cursor is not signed in, one click opens the sign-in page in your browser and PS Buddy notices by itself when you are done. A message typed while signed out waits and is sent right after. The first start is 3 steps: pick your AI, sign in, try it. |
 | **Undo these changes** | Every Do reply takes a History snapshot first, so one click puts the document back. **Stop** sits on the working card while a reply runs. |
+| **Voice** | A mic in the chat box: click it or hold **Ctrl+Space**, speak, and your words appear in the box (English, Urdu, Roman Urdu). **Send by itself after speaking** (Settings › Voice) makes it hands-free. Free and local (faster-whisper small, MIT) - the sound never leaves your PC. One-time download of about 0.75 GB. |
+| **Tidy up suggestion** | After a Do reply, when layers are called "Layer 12" or are empty, PS Buddy offers **Clean up**: clear names, empty layers removed, one Undo step. Nothing changes until you press it. |
 | **First Use** | Five short steps the first time PS Buddy opens: pick your AI, what is sent and to whom, a check of your PC with fixes, the free AI tools, and a practice document so your own files are not touched. Settings › How PS Buddy works opens it again. |
 | **Ask before big changes** | Settings › Do mode: deleting layers, resizing the document and other big changes wait for your **Approve**, and the AI shows its plan first. Small changes go ahead. |
 | **Esc twice** | Press Esc twice to stop everything that is running: the AI reply and an Upscale run. |
@@ -201,13 +209,14 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 | **Check spelling** | `+` › *Check spelling* reads every text layer (in its own language) and lists the mistakes; **Fix all spelling** corrects them in Do mode (with Undo). |
 | **Analyze my design** | The AI looks at the canvas and gives 3–6 suggestion cards, judged against current mobile game UI / playable-ad trends (web search, cached weekly). **Fix it** applies one in Do mode. |
 | **Tools › Change camera** | The selected layer from a new camera position: **Turn / Height / Zoom** on a 3D globe, presets (front, 3/4, side, back, top), batch of angles or one turnaround sheet. **Accuracy check** (on at first): the AI notes one-sided features of your layer, a second AI compares each result with it (right side? not mirrored? same character?) and a wrong picture is made again once. **Not right?** under a result: *Wrong side / Mirrored / Character changed* makes it again with that reason. |
+| **3D depth in Change camera** | With AI Cutout, PS Buddy reads the layer's 3D shape (Depth Anything V2 Small, free for commercial use): the preview turns in 2.5D, **Quick turn (no AI)** makes small turns in seconds with the same character, and the **3D guide** helps the AI keep volumes right in big turns. |
 | **Tools › VFX** | 29 ready 2D game effects in 7 groups — hits & actions (hit flash, slash, explosion, lightning, shield, heal), fire / water / smoke (fire, water splash, rain, smoke puff, rising smoke), particles (confetti, sparkle, fireworks, bubbles, snow), rewards & UI (glow burst, coin shine, level-up rays, 3-star rating, button glow, heart pop), loading (bar, spinner, dots), magic (magic circle, portal) and a cartoon character idle / jump — built from **native editable shape layers** — one `Frame NN` group per frame — straight into the Photoshop **Timeline** at 25 fps, with Aspect Ratio, Max Frames (4-64), Sprite Size, Speed and Loop. *Describe your own effect* and the AI builds it the same way (`vfx_build`). Play it (Space), then *Approve*, *Faster*, *Slower* or *Smoother*; only after Approve it exports a transparent PNG sequence + sprite sheet + JSON and / or a GIF. Follows the `animation-vfx-workflow` skill. |
 | **Spine parts** | `spine_parts_from_layers` cuts the open PSD into Spine-ready parts (trimmed PNGs + a layout JSON with exact positions) for a separate Spine MCP. It never runs on its own: every chat - also a Spine chat that suggests cutting the art in Photoshop - must ask you first (Yes / No), and in PS Buddy you get an Allow / Deny card. Spine rigs and Spine animations themselves are made in the Spine MCP, not here. |
 | **Export layers** | Every layer or group as its own PNG (folders like your groups) + JSON with position, order, opacity, blend mode and clipped layers. @1x/@2x/@3x, trim, padding, Unity / playable presets. Works on a copy, your PSD is untouched. |
 | **Memory** | Remembers how you work, each project and its art style (plain Markdown notes in `~/.psbuddy/memory`) and reminds the AI. *Remember? Yes / No* after a task, or say "remember …" / "yaad rakho …". Not model training. |
-| **Chats & projects** | Every chat is saved, with search and a **•••** menu: Pin, Rename, Move to project, Archive, Delete. **Projects** hold chats, instructions, reference files and memory (shared or project-only). Message time in Auto, 12-hour or 24-hour. |
+| **Chats & projects** | Every chat is saved, with search and a **•••** menu: Pin, Rename, Move to project, Archive, Delete. **Drag a chat onto a project** to move it there. **Projects** hold chats, instructions, reference files and memory (shared or project-only). Message time in Auto, 12-hour or 24-hour. |
 | **Art direction** | Per project **Auto / Always / Off**. A **Game Style Kit** (palette, fonts, buttons, panels, title text) from **11 genre playbooks**, from the open PSD or made by the AI (*Make art direction*: brief, kit, font check, a sample to approve). **Apply** to the selected layer: Button, Panel, Title, Body. |
-| **Images & components** | One library: generated images, cut-outs, references, saved copies and **components** - search, filters, favourites, rename, download, move to a project, select several, delete (Recycle Bin). **Save as component** keeps a button / popup / icon editable for any PSD. **Storage** with a limit (default 5 GB) and your own Save folder. |
+| **Images & components** | One library: generated images, cut-outs, references, saved copies and **components** - search, filters, favourites, rename, download, move to a project, select several, delete (Recycle Bin). Components (saved by the AI with `component_save`) keep a button / popup / icon editable for any PSD. **Storage** with a limit (default 5 GB) and your own Save folder. |
 | **Looks closely** | Every AI (Claude, Codex, Cursor, Antigravity) zooms into the risky parts after a cut-out or build (`view_details`), fixes them and checks again; the pictures it looked at show in the chat. |
 | **Reset PS Buddy** | Settings › Advanced: back to a fresh install (chats, projects, memory, extra accounts, settings), your images stay. |
 | **Skills & tools** | Skills you install for Claude Code or Codex work here too. Optional *Allow scripts & files* and *Use my other MCP servers*, each step approved on the panel. |
@@ -215,7 +224,7 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 | **AI Cutout (free, local)** | **Tools › Cut out objects**: finds the objects in a picture and puts each one in Photoshop as its own layer with a mask, exactly where it was - fur and hair included. Optional pack, installed from the panel (see *AI Cutout* below). |
 | **Every Photoshop, same look** | One CEP panel for Photoshop 2019 and newer (Window > Extensions (legacy) > PS Buddy), rendered in Chromium so 2025 looks exactly like 2019. Dark and light themes. |
 
-### Photoshop MCP — 273 tools for any MCP client
+### Photoshop MCP — 276 tools for any MCP client
 | Area | Highlights |
 | --- | --- |
 | **Core editing** | Layers, groups, text (advanced type, fit to box, find & replace), native shapes and vector masks, layer styles, masks, clipping, adjustments, filters, selections, content-aware fill, Smart Objects, history, actions. |
@@ -225,6 +234,7 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 | **Reference matching** | Pixel / colour / edge comparison, difference overlays, geometry deltas, 2–4 pass correction loop. |
 | **Export & production** | Preflight, multi-scale exports, artboard and component exports, **layers → PNG + JSON**, versioned PSDs, checkpoints and rollback. |
 | **Upscale** | `upscale`: makes a picture / the open document / a layer / a selection 2-8x bigger with free local AI (game art, photo, anime, fast - or your own models), keeps the colours and transparency; `place=False` then `from_file` to look first. `upscale_models` (list / add your own / remove), `upscale_status`, `upscale_setup`. |
+| **Tidy up & depth** | `layer_cleanup` (clear layer names, empty layers removed; `dry_run` only counts), `depth_map`, `depth_turn` (a small camera turn without image AI). |
 | **AI Cutout** | `ai_cutout`: SAM 2.1 + RF-DETR + BiRefNet / ViTMatte on your own PC (no cloud) - every object of an image / the open document as a clean transparent PNG and an editable layer with a mask; modes auto / detect / everything / box / point, crisp or soft (fur) edges. `ai_cutout_analyze` (what could be cut, with a suggestion), `ai_cutout_status`, `ai_cutout_setup`. |
 | **Native painting** | Brush-based painting on separate editable layers (no AI image generation). |
 | **Animation** | Frame animation, timeline control, animated GIF and PNG-sequence export. |
