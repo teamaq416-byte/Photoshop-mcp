@@ -1,5 +1,57 @@
 # Changelog
 
+## v1.7.8 — PS Buddy adapts to you and owns the job
+**Learns by itself**
+- PS Buddy learns from what you **do**, not only what you say: when you undo, rename, restyle or move what it made, the AI is told next time and does it your way.
+- Notes are **saved by themselves**: one line under the reply, *Learned … Undo*. No more *Remember? Yes / No*, no hourly reminder.
+- **Thumbs** under every reply. Thumbs down asks *What was wrong?* with one tap.
+- A tool that failed on your PC is remembered, so the AI takes another way first.
+- What you pick most comes first: the tool you open most, your usual Upscale size, your usual camera angle.
+- Everything is in **Settings › What PS Buddy learned**, on your PC only. Remove one thing or everything.
+
+**Ownership**
+- In Do mode the AI **owns the job**: it finishes the whole request, checks its own result, fixes its mistakes and ends with a short honest report.
+- **One bar above the chat box** shows what PS Buddy can take over (spelling, untidy layers). One tap does one; **Do it all** does everything.
+- Say yes three times and PS Buddy **does it by itself** (renaming only - it never deletes by itself). Close a suggestion three times and it stops offering.
+- A request you type three times is offered as a **button** in the + menu.
+- Never without your yes: saving over your file, deleting / merging / flattening layers, changing layers you did not ask about.
+
+- **Before an export** PS Buddy looks at the document (nothing changes) and lists what is worth fixing first: spelling, layers outside the canvas, empty text layers, smart objects enlarged until they blur, names like "Layer 12". **Fix first** hands it to the AI; you can also export as it is.
+- Before a change that cannot be taken apart again (flatten, merge, resize the document) the AI saves a **safety copy** of the PSD on disk first.
+
+**Task queue**
+- **Keep typing while PS Buddy works.** The next tasks wait in a queue above the chat box and run one after another, each as a normal reply with its own *Undo these changes*.
+- Move a task up or down, take it back to edit it, remove it, or **Clear** the queue. Up to 20 tasks.
+- The queue **stops by itself** when a task does not finish, when PS Buddy asks you something, and when you press Stop. The waiting tasks are kept; **Continue** goes on.
+- A task **belongs to the document it was written for**. On another document it does not run; go back and the queue goes on by itself (or choose *Run here instead*).
+- The queue survives closing the panel and a restart, where it waits for your **Continue**.
+
+**Clearer when the AI cannot go on**
+- "You've hit your weekly limit" and an overdue payment on the AI account now show a clear card with **Use the other AI instead**, not the raw error.
+
+**Knows your PSD**
+- PS Buddy reads the fonts, text sizes and text colours your PSD already uses and tells the AI, so new text matches from the first message.
+- Very large documents (up to 24,000 layers) are read in parts instead of being skipped.
+- Only what you **type** counts as "a request you keep typing": a click on an answer button or *Try again* does not.
+- A request you type with a different number each time ("export at 512 px", "export at 1024 px") becomes a button **with a blank**: tap it, type the number, send.
+
+**Language**
+- PS Buddy answers in **the language you write**: English at first, Roman Urdu when you write Roman Urdu, any other language the same way. Voice follows the chat.
+- PS Buddy's own screen (buttons, hints) is always **English**: writing another language changes the replies, never the buttons.
+
+**Simpler Settings**
+- 13 switches are gone; what they did is built in. Four are left: *Ask before big changes*, *Install updates without asking*, *Allow scripts & files*, *Use my other MCP servers*.
+- **Before / After picture is removed** (Do replies are faster: Photoshop no longer saves two copies per reply). *Undo these changes* is still there.
+
+**Updates that cannot get stuck**
+- Fixed: PCs on 1.7.6 did not update by themselves. The update package marked its files read-only; the 1.7.6 updater copied that mark onto the PC and then could not replace its own files. The package no longer carries the mark.
+- PS Buddy clears a left-over read-only mark by itself when it looks for updates, and Setup clears it before it copies.
+- Old downloads are removed after an update.
+- **Still on 1.7.6?** Run `Photoshop-MCP-Setup.exe` once (Photoshop closed). After that updates arrive by themselves again.
+- **Step by step:** from the next version on, a new release reaches every PC two days after it is out; **Check for updates** gets it today.
+- **If an update cannot be installed** a window says so, with **Download Setup**, **Try again** and **Send report**; PS Buddy tries once more by itself the next day.
+- **Send report** (Settings › Updates): one zip with the logs on your Desktop - no chats, no pictures, no keys.
+
 ## v1.7.7 — Voice, drag chats into projects, 3D depth, AI noise clean
 **Voice** (new)
 - A **mic in the chat box**: click it (or hold **Ctrl+Space**), speak, and your words appear in the box - fix them, then send. **Esc** throws a recording away.

@@ -43,7 +43,7 @@ Built step by step since before October 2026: **24 public releases and 90+ updat
 
 1. **Type** what you want in the PS Buddy chat panel inside Photoshop. **Ask** only looks, **Do** makes changes.
 2. **The AI builds it** with Photoshop's own shape layers, live text and Smart Objects.
-3. **Change or undo:** ask for changes in the chat, or press **Undo these changes** to undo the whole step. A **Before / After** slider shows what changed.
+3. **Change or undo:** ask for changes in the chat, or press **Undo these changes** to undo the whole step.
 
 Open the panel from **Window › Extensions (legacy) › PS Buddy**, or **Plugins › PS Buddy**.
 
@@ -55,7 +55,9 @@ Open the panel from **Window › Extensions (legacy) › PS Buddy**, or **Plugin
 
 <p align="center"><img src="docs/img/change-camera.png" alt="Change camera: the 3D globe, Quick turn without AI and the 3D guide" width="760"></p>
 
-<p align="center"><img src="docs/img/tidy-up.png" alt="After a reply PS Buddy offers to tidy up the layers: Clean up, Not now" width="760"></p>
+<p align="center"><img src="docs/img/ownership.png" alt="Ownership: one bar above the chat box with what PS Buddy can take over, and Do it all" width="760"></p>
+
+<p align="center"><img src="docs/img/learns.png" alt="PS Buddy adapts to you: notes learned by themselves with Undo, thumbs on every reply" width="760"></p>
 
 **Try saying:**
 
@@ -111,7 +113,7 @@ All **images** and reusable **components** in one place.
 
 ## Pick your AI
 
-<p align="center"><img src="docs/img/pick-ai.png" alt="The PS Buddy AI picker with Claude, Codex, Antigravity and Cursor, and the Continue with another account button after a usage limit" width="760"></p>
+<p align="center"><img src="docs/img/pick-ai.png" alt="The PS Buddy AI picker with Claude, Codex, Antigravity and Cursor, and the Use Codex instead button after a usage limit" width="760"></p>
 
 <p align="center"><img src="docs/img/works-with-you.png" alt="Paused: you are on another document tab" width="760"></p>
 
@@ -189,12 +191,13 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 | **Ask / Do** | **Ask** (blue) only looks and explains, it never changes your PSD. **Do** (amber) makes the changes; risky steps (scripts, closing files, mouse control) ask *Allow / Deny* first. |
 | **Sign in with browser** | No terminal: if Claude, Codex or Cursor is not signed in, one click opens the sign-in page in your browser and PS Buddy notices by itself when you are done. A message typed while signed out waits and is sent right after. The first start is 3 steps: pick your AI, sign in, try it. |
 | **Undo these changes** | Every Do reply takes a History snapshot first, so one click puts the document back. **Stop** sits on the working card while a reply runs. |
-| **Voice** | A mic in the chat box: click it or hold **Ctrl+Space**, speak, and your words appear in the box (English, Urdu, Roman Urdu). **Send by itself after speaking** (Settings › Voice) makes it hands-free. Free and local (faster-whisper small, MIT) - the sound never leaves your PC. One-time download of about 0.75 GB. |
-| **Tidy up suggestion** | After a Do reply, when layers are called "Layer 12" or are empty, PS Buddy offers **Clean up**: clear names, empty layers removed, one Undo step. Nothing changes until you press it. |
+| **Voice** | A mic in the chat box: click it or hold **Ctrl+Space**, speak, and your words appear in the box (the language of your chat: English, Urdu, Roman Urdu …). **Send by itself after speaking** (Settings › Voice) makes it hands-free. Free and local (faster-whisper small, MIT) - the sound never leaves your PC. One-time download of about 0.75 GB. |
+| **Ownership** | In Do mode the AI owns the job: it finishes the whole request, checks its result, fixes its own mistakes and ends with a short honest report. One bar above the chat box shows what PS Buddy can take over (spelling, untidy layers): one tap does one, **Do it all** does everything. Say yes three times and it does it by itself (renaming only - it never deletes by itself). Never without your yes: saving over your file, deleting or flattening layers, changing layers you did not ask about. |
+| **Task queue** | Keep typing while PS Buddy works: the next tasks wait above the chat box and run one after another, each with its own Undo. The queue stops by itself when a task does not finish, when PS Buddy asks you something, on Stop, and when the open document is not the task's. |
+| **Learns by itself** | PS Buddy learns from what you do: when you undo, rename, restyle or move what it made, the AI is told next time. Notes are saved by themselves (*Learned … Undo*), every reply has thumbs, a tool that failed on your PC is avoided next time, and what you pick most comes first. All of it is in **Settings › What PS Buddy learned**, on your PC only. |
 | **First Use** | Five short steps the first time PS Buddy opens: pick your AI, what is sent and to whom, a check of your PC with fixes, the free AI tools, and a practice document so your own files are not touched. Settings › How PS Buddy works opens it again. |
 | **Ask before big changes** | Settings › Do mode: deleting layers, resizing the document and other big changes wait for your **Approve**, and the AI shows its plan first. Small changes go ahead. |
 | **Esc twice** | Press Esc twice to stop everything that is running: the AI reply and an Upscale run. |
-| **Before / After** | After a Do reply, drag the slider to compare your document before and after (Settings › Do mode to turn it off). |
 | **Friendly errors** | Plain words and one button: **Sign in with browser**, **Fix it** (reconnects to Photoshop when it stops answering; Ask retries once by itself) or **Try again**. The technical text is under **Details**. |
 | **Reference images** | Paste, drop or add an image, then *Match this style*, *Recreate as layers*, *Place as Smart Object* or *Compare*. |
 | **Model & effort** | Click the AI button: pick Claude / Codex / Antigravity / Cursor (Antigravity and Cursor are listed when their CLI is installed), the model (More models: Fable, Sonnet, Haiku, older Opus) and Effort Low / Medium / High / Extra / Max. |
@@ -203,8 +206,7 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 | **Buttons for questions** | When the AI asks you to choose (Native / Generated / Hybrid, keep or replace…) the options are buttons; several questions get one *Send answers*. |
 | **Approve images card** | Before Codex generates, a card lists every image (name, size, note): untick what you don't want, then *Approve*, *Change…* or *No*. |
 | **My templates** | `+` › *Save what I typed as a template*; templates sit in the `+` menu and fill the box (with Ask / Do). |
-| **Done chime** | Jobs longer than 20 s end with a chime and a Windows / macOS notification (Settings › Advanced › Memory). |
-| **Hourly memory check** | After a stretch of work PS Buddy offers *Review & save*: the AI lists what it learned and you keep or forget each note. Every 30 min / 1 h / 2 h or off. |
+| **Done chime** | Jobs longer than 20 s end with a chime and a Windows / macOS notification. |
 | **Game design & Photoshop expert** | PS Buddy answers game UI/UX, art direction, Photoshop and photo-editing questions like a senior designer: for every question it pulls the matching parts of its built-in guides (store / IAP, popups, HUD, typography, safe areas, style pillars, layer styles, masks, retouching, colour grading…) and gives concrete values and steps. Start cards: *Game UI / UX + art review*, *Art direction brief*, *Improve this photo*. The same guides ship as the skills `game-art-direction-ux` and `photoshop-photo-expert` for Claude Code / Codex. |
 | **Check spelling** | `+` › *Check spelling* reads every text layer (in its own language) and lists the mistakes; **Fix all spelling** corrects them in Do mode (with Undo). |
 | **Analyze my design** | The AI looks at the canvas and gives 3–6 suggestion cards, judged against current mobile game UI / playable-ad trends (web search, cached weekly). **Fix it** applies one in Do mode. |
@@ -213,8 +215,8 @@ Python, the Codex CLI, Claude Code, Claude Desktop, Antigravity and Cursor thems
 | **Tools › VFX** | 29 ready 2D game effects in 7 groups — hits & actions (hit flash, slash, explosion, lightning, shield, heal), fire / water / smoke (fire, water splash, rain, smoke puff, rising smoke), particles (confetti, sparkle, fireworks, bubbles, snow), rewards & UI (glow burst, coin shine, level-up rays, 3-star rating, button glow, heart pop), loading (bar, spinner, dots), magic (magic circle, portal) and a cartoon character idle / jump — built from **native editable shape layers** — one `Frame NN` group per frame — straight into the Photoshop **Timeline** at 25 fps, with Aspect Ratio, Max Frames (4-64), Sprite Size, Speed and Loop. *Describe your own effect* and the AI builds it the same way (`vfx_build`). Play it (Space), then *Approve*, *Faster*, *Slower* or *Smoother*; only after Approve it exports a transparent PNG sequence + sprite sheet + JSON and / or a GIF. Follows the `animation-vfx-workflow` skill. |
 | **Spine parts** | `spine_parts_from_layers` cuts the open PSD into Spine-ready parts (trimmed PNGs + a layout JSON with exact positions) for a separate Spine MCP. It never runs on its own: every chat - also a Spine chat that suggests cutting the art in Photoshop - must ask you first (Yes / No), and in PS Buddy you get an Allow / Deny card. Spine rigs and Spine animations themselves are made in the Spine MCP, not here. |
 | **Export layers** | Every layer or group as its own PNG (folders like your groups) + JSON with position, order, opacity, blend mode and clipped layers. @1x/@2x/@3x, trim, padding, Unity / playable presets. Works on a copy, your PSD is untouched. |
-| **Memory** | Remembers how you work, each project and its art style (plain Markdown notes in `~/.psbuddy/memory`) and reminds the AI. *Remember? Yes / No* after a task, or say "remember …" / "yaad rakho …". Not model training. |
-| **Chats & projects** | Every chat is saved, with search and a **•••** menu: Pin, Rename, Move to project, Archive, Delete. **Drag a chat onto a project** to move it there. **Projects** hold chats, instructions, reference files and memory (shared or project-only). Message time in Auto, 12-hour or 24-hour. |
+| **Memory** | Remembers how you work, each project, its art style and mistakes not to repeat (plain Markdown notes in `~/.psbuddy/memory`) and reminds the AI. Saved by itself with *Undo*, or say "remember …" / "yaad rakho …". Not model training. |
+| **Chats & projects** | Every chat is saved, with search and a **•••** menu: Pin, Rename, Move to project, Archive, Delete. **Drag a chat onto a project** to move it there. **Projects** hold chats, instructions, reference files and memory (shared or project-only). Message time like your computer (12- or 24-hour). |
 | **Art direction** | Per project **Auto / Always / Off**. A **Game Style Kit** (palette, fonts, buttons, panels, title text) from **11 genre playbooks**, from the open PSD or made by the AI (*Make art direction*: brief, kit, font check, a sample to approve). **Apply** to the selected layer: Button, Panel, Title, Body. |
 | **Images & components** | One library: generated images, cut-outs, references, saved copies and **components** - search, filters, favourites, rename, download, move to a project, select several, delete (Recycle Bin). Components (saved by the AI with `component_save`) keep a button / popup / icon editable for any PSD. **Storage** with a limit (default 5 GB) and your own Save folder. |
 | **Looks closely** | Every AI (Claude, Codex, Cursor, Antigravity) zooms into the risky parts after a cut-out or build (`view_details`), fixes them and checks again; the pictures it looked at show in the chat. |
@@ -378,15 +380,22 @@ is checked against its sha256 and tested before it is used).
 
 ## Updates
 
-<p align="center"><img src="docs/img/stays-updated.png" alt="PS Buddy: a new version is ready, with What's new, Update now, Remind me later, Skip this version and Do not show again" width="760"></p>
+<p align="center"><img src="docs/img/stays-updated.png" alt="PS Buddy: a new version is ready, with What's new, Update now, Remind me later and Skip this version" width="760"></p>
 
 Like a normal app: installed copies look for a new release a minute after start and every 6 hours and download it
 in the background. PS Buddy then shows **A new version of PS Buddy is ready** with **What's new** (that version's
 part of the [CHANGELOG](CHANGELOG.md)), your current and the new version, and the choices **Update now**, **Remind me**
-(in 1 hour / tomorrow / next week), **Skip this version** or **Do not show again** (no more pop-ups; **Settings › Updates**
-still updates, and a switch there turns the pop-up back on). It never interrupts a running reply. The update takes under a minute: backup first,
-your chats and settings kept, rolled back on any error; afterwards **Updated to …** shows once what changed.
-**Settings › Updates** has **Check for updates**, **What's new**, **Download updates automatically** and
+(in 1 hour / tomorrow / next week) or **Skip this version**. It never interrupts a running reply. The update takes
+under a minute: backup first, your chats and settings kept, rolled back on any error; afterwards **Updated to …** shows
+once what changed.
+
+- **Step by step:** a new version reaches every PC two days after it is out, so a bad release is seen before it is
+  everywhere. **Check for updates** gets it today.
+- **If an update cannot be installed** PS Buddy says so in a window with **Download Setup**, **Try again** and
+  **Send report**, and tries once more by itself the next day.
+- **Send report** saves one zip with the logs on your Desktop (no chats, no pictures, no keys) for whoever helps you.
+
+**Settings › Updates** has **Check for updates**, **What's new**, **Send report** and
 **Install updates without asking** (off by default). On Windows there is also **Start menu › Photoshop MCP › Check for updates**.
 
 **The AI tools stay current too.** Once a week, when PS Buddy is idle, it updates Claude Code, Codex and the Cursor

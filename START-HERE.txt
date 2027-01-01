@@ -1,5 +1,11 @@
-PHOTOSHOP MCP v1.7.7 + PS BUDDY PANEL
+PHOTOSHOP MCP v1.7.8 + PS BUDDY PANEL
 ====================================================================
+NEW in 1.7.8: PS Buddy adapts to you - it learns from what you do (undo, rename, restyle), saves notes by itself (Undo),
+  has thumbs under every reply, owns Do jobs (checks and fixes its own work), shows one bar with what it can take over
+  ("Do it all"), answers in the language you write, and Settings is much smaller. Before / After picture is removed.
+  It checks the document before an export, reads the fonts and colours your PSD uses, and updates say clearly when
+  they fail (Download Setup, Send report).
+  Task queue: keep typing while PS Buddy works - the next tasks wait their turn and run one after another.
 NEW in 1.7.7: Voice - a mic in the chat box (free, on your PC); PS Buddy suggests tidying the layers after a Do reply;
   drag a chat onto a project to move it; Change camera
   reads the 3D shape (2.5D preview, Quick turn without AI, 3D guide); Upscale cleans noise with AI and has 1x Clean.
